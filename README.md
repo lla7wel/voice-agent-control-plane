@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/lla7wel/voice-agent-control-plane/actions/workflows/ci.yml/badge.svg)](https://github.com/lla7wel/voice-agent-control-plane/actions/workflows/ci.yml)
 
+**Portfolio case study:** [device-to-control-plane architecture and evidence](https://www.mohamedelbahlool.com/en/work/pico-voice-terminal/)
+
 A self-hosted backend for push-to-talk voice devices: streaming
 speech-to-text, an LLM agent with permission-gated tools, per-device
 conversation memory — and a built-in admin console where **everything** is
